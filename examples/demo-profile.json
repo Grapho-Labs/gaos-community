@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "business_name": "Example Creative Studio",
+  "business_type": "Creative or service business",
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "markets": {
+    "priority_geographies": [
+      "United Kingdom",
+      "Ireland"
+    ],
+    "priority_industries": [
+      "Independent retail",
+      "Professional services"
+    ],
+    "excluded_industries": [
+      "Gambling"
+    ],
+    "excluded_geographies": [],
+    "target_customer_types": [
+      "Small businesses"
+    ]
+  },
+  "services": [
+    "Brand identity",
+    "Website design"
+  ],
+  "targets": {
+    "monthly_revenue": 10000,
+    "six_month_monthly_revenue": null,
+    "twelve_month_monthly_revenue": null,
+    "monthly_new_clients": 2
+  },
+  "commercial": {
+    "minimum_project_value": 1000,
+    "preferred_project_value_min": null,
+    "preferred_project_value_max": null,
+    "minimum_monthly_retainer": 500,
+    "preferred_monthly_retainer_min": null,
+    "preferred_monthly_retainer_max": null
+  },
+  "operations": {
+    "working_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "max_qualified_leads_per_run": 5,
+    "max_outreach_drafts_per_run": 3,
+    "follow_up_business_days": [
+      4,
+      10
+    ],
+    "capacity_notes": "",
+    "approval_owner_role": "Business owner or authorized delegate"
+  },
+  "lead_scoring": {
+    "weights": {
+      "service_fit": 25,
+      "current_trigger": 25,
+      "commercial_fit": 20,
+      "evidence_quality": 20,
+      "professional_route": 10
+    },
+    "optional_threshold": null
+  },
+  "tools": {
+    "crm": "none",
+    "email": "none",
+    "file_storage": "local",
+    "research": "available authorized sources",
+    "notes": "Connect services separately; no credentials here."
+  },
+  "portfolio": {
+    "approved_public_examples": [],
+    "strengths": []
+  }
+}

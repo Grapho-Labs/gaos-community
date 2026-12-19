@@ -17,6 +17,6 @@ From the root use `python3 gaos.py install --agent claude-code` or `python3 gaos
 - [Gemini CLI skills](https://geminicli.com/docs/cli/skills/)
 - [Cursor Agent Skills](https://cursor.com/changelog/2-4)
 
-The adapter file placement and manifest were locally tested. Actual session discovery and live tool behavior have not been end-to-end tested on each assistant; versions and organizational settings can affect discovery. There is no claim of compatibility with every AI model, and no need for a particular model vendor to edit the profile.
+The adapter file placement and manifest were locally tested. A maintainer-provided Codex report recorded native discovery of all 18 project skills in an isolated macOS project, but independent fresh invocation remains unverified. Actual session discovery and live tool behavior have not been end-to-end tested on each assistant; versions and organizational settings can affect discovery. There is no claim of compatibility with every AI model, and no need for a particular model vendor to edit the profile.
 
 For a reproducible, synthetic test procedure and recorded verification status, see [release verification](verification.md). Passing local or CI tests does not prove that an assistant discovers or follows a skill in a live session.

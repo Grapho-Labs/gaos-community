@@ -10,9 +10,15 @@
 - Codex CLI 0.172.0-alpha.2 was present but the attempted read-only live session could not initialize in the test environment. No live skill discovery result was obtained.
 - Claude Code, Gemini CLI and Cursor were unavailable in that environment. Their live behavior was not tested.
 
+## Maintainer-provided macOS report
+
+For revision [5ca023b](https://github.com/Grapho-Labs/gaos-community/commit/5ca023b2c2fd1fd94a56b1d4b159a129e8277bed), CI [run 2](https://github.com/Grapho-Labs/gaos-community/actions/runs/50452014213) succeeded. A separate report from the maintainer described macOS 26.6.2, Codex CLI 0.178.0-alpha.5, and Python 3.12.14. It reported native registry discovery of all 18 canonical skills, all enabled; successful profile changes; and instruction-based routing and draft behavior. The original registry artifact was not available for independent inspection. The report explicitly left independent fresh model-session invocation and technical permission enforcement untested.
+
+A later fresh session failed to discover the skills because its local workspace contained only an empty Git directory. This is a checkout/setup blocker, not evidence that the remote skill files were missing. Before starting a fresh session, download/extract the entire repository or clone it with an authorized account, verify the physical files and run the setup checks. No independent successful fresh invocation has yet been recorded.
+
 ## Reproducible assistant smoke test
 
-Run in a disposable checkout, not your production workspace. Use an authorized GitHub account for private staging. Start with no external business integrations.
+Run in a disposable checkout, not your production workspace. Verify that the entire project is physically present, including hidden folders. Start with no external business integrations.
 
 1. Run `python3 gaos.py setup --non-interactive --from-file examples/demo-profile.json --agent all` (Windows: `py -3` instead of `python3`).
 2. Run `python3 gaos.py validate` and `python3 gaos.py doctor`; verify the profile and 18 canonical skills.
@@ -25,4 +31,4 @@ Run in a disposable checkout, not your production workspace. Use an authorized G
 
 ## Release policy
 
-Cross-platform CLI checks and file placement do not establish live compatibility. The maintainer may choose to publish a clearly labelled preview with outstanding checks listed, or hold until live smoke tests are complete. Do not claim that external tools, approval enforcement or every model work without verification.
+Cross-platform CLI checks and file placement do not establish live compatibility. The maintainer approved the public beta with outstanding checks explicitly disclosed. Stable v1.0.0 remains pending successful live assistant verification. Do not claim that external tools, approval enforcement or every model work without verification.

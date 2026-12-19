@@ -1,12 +1,14 @@
-# GAOS Community Edition v1.0
+# GAOS Community Edition v1.0.0-beta.1
 
 **An adaptable AI agency operations skill library** — created by Grapho Design Studio.
 
 GAOS connects 18 modular workflows covering prospect discovery, validation, research, audits, outreach drafts, sales, proposals, onboarding, planning, creative production, marketing, quality assurance and delivery. Use a single orchestrator or choose an individual skill.
 
-This is a review-ready Community Edition release candidate for a GitHub repository. It is a separate, public-oriented adaptation of the internal GAOS architecture, not a copy of the confidential production configuration. No real client records, credentials, business targets or internal schedules are included.
+**Public beta:** This early-access release is intended for experimentation and community feedback, not production-critical automation. It is a separate, public-oriented adaptation of the internal GAOS architecture, not a copy of the confidential production configuration. No real client records, credentials, business targets or internal schedules are included.
 
 ## Quick start
+
+Download the source (including its hidden `.agents/` folder), or clone the repository into a fresh directory. Ensure that `gaos.py`, `examples/demo-profile.json` and `.agents/skills/gaos-master-orchestrator/SKILL.md` are physically present before opening a new assistant session. An empty Git checkout or a GitHub connection alone cannot discover project skills.
 
 Open this repository folder as your Codex project. The project-level skills already ship under `.agents/skills/`. Python 3.10+ is used for the optional local configuration wizard; no third-party Python packages are required.
 
@@ -45,6 +47,14 @@ If Python is not installed, configure manually using [the quick-start guide](doc
 
 Edit your private `.gaos/profile.json` anytime; no skill editing required. Empty and null fields allow you to define preferences later. Data and reports in `.gaos/` are deliberately excluded from Git.
 
+## Beta verification status
+
+- **Passed:** nine local checks and six CI matrix jobs on Linux, macOS and Windows with Python 3.10 and 3.12.
+- **Reported passed:** native Codex registry discovery of 18 of 18 enabled project skills in an isolated macOS test project; profile edits and instruction-based workflows.
+- **Outstanding:** fresh independent Codex model invocation, native live testing in Claude Code, Gemini CLI and Cursor, and technical integration/permission enforcement. A later Codex session opened an empty local checkout and could not discover the skills; use the complete project folder.
+
+GAOS provides instruction-based approval guidance, not a technical guarantee against unauthorized actions. Keep external integrations disabled while evaluating the beta. See [verification](docs/verification.md) for the scope of the evidence.
+
 ## Documentation
 
 - [Setup and prompts](docs/quick-start.md)
@@ -70,4 +80,4 @@ The initial staging revision passed the GitHub Actions matrix on Linux, macOS an
 
 ## License
 
-GAOS Community Edition is licensed under the [MIT License](LICENSE), copyright (c) 2026 Grapho Design Studio. The license applies to the Community Edition content included in this repository; Grapho's proprietary implementation is separate and not included. The repository is staged; public publication and live assistant verification are pending.
+GAOS Community Edition is licensed under the [MIT License](LICENSE), copyright (c) 2026 Grapho Design Studio. The license applies to the Community Edition content included in this repository; Grapho's proprietary implementation is separate and not included. Live assistant verification continues during the public beta.

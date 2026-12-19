@@ -1,0 +1,71 @@
+# GAOS Community Edition v1.0
+
+**An adaptable AI agency operations skill library** — created by Grapho Design Studio.
+
+GAOS connects 18 modular workflows covering prospect discovery, validation, research, audits, outreach drafts, sales, proposals, onboarding, planning, creative production, marketing, quality assurance and delivery. Use a single orchestrator or choose an individual skill.
+
+This is a review-ready Community Edition release candidate for a GitHub repository. It is a separate, public-oriented adaptation of the internal GAOS architecture, not a copy of the confidential production configuration. No real client records, credentials, business targets or internal schedules are included.
+
+## Quick start
+
+Open this repository folder as your Codex project. The project-level skills already ship under `.agents/skills/`. Python 3.10+ is used for the optional local configuration wizard; no third-party Python packages are required.
+
+**macOS / Linux**
+
+```sh
+python3 gaos.py setup
+python3 gaos.py validate
+python3 gaos.py doctor
+```
+
+**Windows PowerShell**
+
+```powershell
+py -3 gaos.py setup
+py -3 gaos.py validate
+py -3 gaos.py doctor
+```
+
+If Python is not installed, configure manually using [the quick-start guide](docs/quick-start.md). For Claude Code or Cursor, run the matching installer first (see [compatibility](docs/compatibility.md)). Gemini CLI uses the included canonical folder. Then open a new assistant session in this folder:
+
+> Use gaos-master-orchestrator to review my profile and recommend the next three internal actions. Draft only.
+
+## Make it your own
+
+| Setting | Editable examples |
+| --- | --- |
+| Geography | City, region, country, worldwide, priority order |
+| Target audience | Industries, customer types, exclusions |
+| Business services | Design, consulting, development, marketing or your own |
+| Commercial preferences | Currency, project fees, retainers |
+| Revenue and growth goals | Monthly targets, six- and twelve-month targets |
+| Operations | Work days, follow-up cadence, counts, capacity |
+| Lead qualification | Adjustable scoring weights and optional threshold |
+| Tools and language | Your chosen CRM, email, storage, research sources and languages |
+
+Edit your private `.gaos/profile.json` anytime; no skill editing required. Empty and null fields allow you to define preferences later. Data and reports in `.gaos/` are deliberately excluded from Git.
+
+## Documentation
+
+- [Setup and prompts](docs/quick-start.md)
+- [Workflow map and 18 skill stages](docs/workflow.md)
+- [Human approval, evidence and privacy](docs/operating-rules.md)
+- [Editable profile reference](config/README.md)
+- [Examples](examples/README.md)
+- [Cross-assistant compatibility](docs/compatibility.md)
+- [Governance and contributions](docs/governance.md)
+- [Maintainer release checklist](docs/release-checklist.md)
+
+GAOS is not a hosted SaaS or autonomous sales engine. An assistant capable of interpreting skills is required; research and other actions require available, authorized tools. Local setup and planning are free of third-party package dependencies; AI subscriptions, APIs, hosting and integrations may have separate fees. The user remains in control of external actions.
+
+## Development
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+The included CI workflow is configured for Linux, macOS and Windows. It will run after upload to GitHub if Actions is enabled.
+
+## License
+
+GAOS Community Edition is licensed under the [MIT License](LICENSE), copyright (c) 2026 Grapho Design Studio. The license applies to the Community Edition content included in this repository; Grapho's proprietary implementation is separate and not included. Public staging and release verification are still pending.

@@ -1,0 +1,3 @@
+# Default reviewer for official Community Edition changes.
+# Enforcement requires a supported GitHub branch protection or ruleset.
+* @grapho-design-studio

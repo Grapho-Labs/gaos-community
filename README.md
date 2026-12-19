@@ -55,6 +55,8 @@ Edit your private `.gaos/profile.json` anytime; no skill editing required. Empty
 - [Cross-assistant compatibility](docs/compatibility.md)
 - [Governance and contributions](docs/governance.md)
 - [Maintainer release checklist](docs/release-checklist.md)
+- [Release verification and assistant smoke tests](docs/verification.md)
+- [Changelog](CHANGELOG.md)
 
 GAOS is not a hosted SaaS or autonomous sales engine. An assistant capable of interpreting skills is required; research and other actions require available, authorized tools. Local setup and planning are free of third-party package dependencies; AI subscriptions, APIs, hosting and integrations may have separate fees. The user remains in control of external actions.
 
@@ -64,8 +66,8 @@ GAOS is not a hosted SaaS or autonomous sales engine. An assistant capable of in
 python3 -m unittest discover -s tests -v
 ```
 
-The included CI workflow is configured for Linux, macOS and Windows. It will run after upload to GitHub if Actions is enabled.
+The initial staging revision passed the GitHub Actions matrix on Linux, macOS and Windows with Python 3.10 and 3.12. See [verification](docs/verification.md) for scope and outstanding live assistant tests.
 
 ## License
 
-GAOS Community Edition is licensed under the [MIT License](LICENSE), copyright (c) 2026 Grapho Design Studio. The license applies to the Community Edition content included in this repository; Grapho's proprietary implementation is separate and not included. Public staging and release verification are still pending.
+GAOS Community Edition is licensed under the [MIT License](LICENSE), copyright (c) 2026 Grapho Design Studio. The license applies to the Community Edition content included in this repository; Grapho's proprietary implementation is separate and not included. The repository is staged; public publication and live assistant verification are pending.

@@ -18,3 +18,5 @@ From the root use `python3 gaos.py install --agent claude-code` or `python3 gaos
 - [Cursor Agent Skills](https://cursor.com/changelog/2-4)
 
 The adapter file placement and manifest were locally tested. Actual session discovery and live tool behavior have not been end-to-end tested on each assistant; versions and organizational settings can affect discovery. There is no claim of compatibility with every AI model, and no need for a particular model vendor to edit the profile.
+
+For a reproducible, synthetic test procedure and recorded verification status, see [release verification](verification.md). Passing local or CI tests does not prove that an assistant discovers or follows a skill in a live session.

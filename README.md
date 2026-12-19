@@ -1,12 +1,27 @@
 # GAOS Community Edition v1.0.0-beta.1
 
-**An adaptable AI agency operations skill library** — created by Grapho Design Studio.
+**Agency operations, on your terms.**
+
+An open-source AI agency workflow library created by Grapho Design Studio and maintained by Grapho Labs.
+
+[![GAOS local checks](https://github.com/Grapho-Labs/gaos-community/actions/workflows/test.yml/badge.svg)](https://github.com/Grapho-Labs/gaos-community/actions/workflows/test.yml)
+
+[Download the public beta](https://github.com/Grapho-Labs/gaos-community/releases/tag/v1.0.0-beta.1) · [Quick start](#quick-start) · [Report a compatibility result](https://github.com/Grapho-Labs/gaos-community/issues/new/choose) · [Roadmap](docs/roadmap.md)
 
 GAOS connects 18 modular workflows covering prospect discovery, validation, research, audits, outreach drafts, sales, proposals, onboarding, planning, creative production, marketing, quality assurance and delivery. Use a single orchestrator or choose an individual skill.
 
 **Public beta:** This early-access release is intended for experimentation and community feedback, not production-critical automation. It is a separate, public-oriented adaptation of the internal GAOS architecture, not a copy of the confidential production configuration. No real client records, credentials, business targets or internal schedules are included.
 
 ## Quick start
+
+For a fresh checkout, use the [release ZIP](https://github.com/Grapho-Labs/gaos-community/releases/tag/v1.0.0-beta.1) or clone:
+
+```sh
+git clone https://github.com/Grapho-Labs/gaos-community.git
+cd gaos-community
+```
+
+The project includes a **private, local browser profile builder** in [`docs/index.html`](docs/index.html). Open that file from a complete checkout to configure your business and download a JSON profile. The builder is intended for GitHub Pages deployment after maintainer review; no hosted URL is assumed. The Python wizard below remains available.
 
 Download the source (including its hidden `.agents/` folder), or clone the repository into a fresh directory. Ensure that `gaos.py`, `examples/demo-profile.json` and `.agents/skills/gaos-master-orchestrator/SKILL.md` are physically present before opening a new assistant session. An empty Git checkout or a GitHub connection alone cannot discover project skills.
 
@@ -67,6 +82,9 @@ GAOS provides instruction-based approval guidance, not a technical guarantee aga
 - [Maintainer release checklist](docs/release-checklist.md)
 - [Release verification and assistant smoke tests](docs/verification.md)
 - [Changelog](CHANGELOG.md)
+- [Community roadmap](docs/roadmap.md)
+- [Responsible disclosure](SECURITY.md)
+- [Landing page and builder maintenance](docs/site-maintenance.md)
 
 GAOS is not a hosted SaaS or autonomous sales engine. An assistant capable of interpreting skills is required; research and other actions require available, authorized tools. Local setup and planning are free of third-party package dependencies; AI subscriptions, APIs, hosting and integrations may have separate fees. The user remains in control of external actions.
 
@@ -74,6 +92,7 @@ GAOS is not a hosted SaaS or autonomous sales engine. An assistant capable of in
 
 ```sh
 python3 -m unittest discover -s tests -v
+node --test tests/test-profile-builder.cjs
 ```
 
 The initial staging revision passed the GitHub Actions matrix on Linux, macOS and Windows with Python 3.10 and 3.12. See [verification](docs/verification.md) for scope and outstanding live assistant tests.
